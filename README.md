@@ -46,8 +46,6 @@ I'm a Computer Science undergraduate at KIET Group of Institutions, interested i
 ## GitHub activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashwant-verma&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashwant-verma&layout=compact&theme=github_dark&hide_border=true" alt="Top repository languages" />
   <br/>
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashwant-verma&theme=github-compact&hide_border=true&area=true&color=58A6FF&line=0891B2&point=58A6FF" alt="GitHub contribution activity graph" />
 </div>
